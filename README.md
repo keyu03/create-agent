@@ -68,4 +68,4 @@ powershell -ExecutionPolicy Bypass -File install.ps1
 ## 尚未建立
 
 - 擴充包：某項特殊要求在第二個專案出現時才建立（例如 `i18n`）
-- `project-sdd-flow` 的步驟 0 尚未加上「讀專案設定檔」的指引
+- `project-sdd-flow` 不在本 repo（它是既有的全域 skill）：2026-11-27 已直接在 `~/.claude/skills/` 與 `~/.agents/skills/` 兩處加上「先讀專案設定檔」的指引，安裝腳本不會管它
