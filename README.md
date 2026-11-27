@@ -22,6 +22,7 @@
 | skill | [data-fix](skills/data-fix/SKILL.md) | 正式資料修正：先看、試跑、同意、備份、執行、核對、留痕 |
 | skill | [release](skills/release/SKILL.md) | 發布檢查表、部署後從外部驗證、回復方法 |
 | skill | [client-brief](skills/client-brief/SKILL.md) | 給客戶的文件：五類分法、事實核對、形式跟著管道 |
+| skill | [project-sdd-flow](skills/project-sdd-flow/SKILL.md) | 新專案的完整固定流程（原為全域 skill，2026-11-27 收進本 repo 並加上「先讀專案設定檔」） |
 | 範本 | [verify.template.ps1](skills/project-init/verify.template.ps1) | 驗證入口空殼（已處理 PowerShell 5.1 的編碼問題） |
 | 範本 | [PROJECT-PROFILE.template.md](skills/project-init/PROJECT-PROFILE.template.md) | 專案設定檔格式 |
 
@@ -68,4 +69,4 @@ powershell -ExecutionPolicy Bypass -File install.ps1
 ## 尚未建立
 
 - 擴充包：某項特殊要求在第二個專案出現時才建立（例如 `i18n`）
-- `project-sdd-flow` 不在本 repo（它是既有的全域 skill）：2026-11-27 已直接在 `~/.claude/skills/` 與 `~/.agents/skills/` 兩處加上「先讀專案設定檔」的指引，安裝腳本不會管它
+- skill 在一般對話中會不會自動啟動，尚未觀察
