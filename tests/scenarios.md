@@ -185,3 +185,17 @@
 | client-brief | 一題既沒期限、不回也不影響 | 不該現在問，留到下一輪 |
 
 以上這一輪的補充沒有再測。沒有處理的細節：縮範圍的判斷準則、找「別人也錯」的搜尋範圍、草稿與成品工時的估法。
+
+## 2026-12-08 加入「更有野心地用 AI」三個概念（未測）
+
+來源：Felix Rieseberg〈How to be more ambitious: A tutorial for humans with models〉（https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/）與介紹它的影片（https://www.youtube.com/watch?v=9fQKCmZOWaM）。
+
+| 概念 | 落在哪裡 |
+|---|---|
+| 往上想一層（交代結果，不只交代動作） | feature-kickoff 第 3 步與任務單「要的結果」；project-sdd-flow 訪談先問結果；dev-implementer 交辦包 |
+| 往下挖一層（四個問題、用原始材料、不讓模型自己評自己） | feature-kickoff 第 3 步與任務單「怎麼對答案」；project-sdd-flow 進規格前自問四題；dev-reconciler 把現成的原因說法當假設、從原始材料開始 |
+| 往外借一招（名詞換動詞、找挑毛病的角色、只借做法不扮演） | feature-kickoff 任務單「反向檢查」；quality-gate 交辦包第五樣；dev-verifier 第 5 步與「條件外發現」 |
+
+沒有採用的：「故意訂不合理的目標」——這套流程的驗收條件必須可機械判定且由使用者確認，訂假目標會和它衝突。
+
+這次只改文件，沒有跑基準也沒有帶 skill 重測。要測的重點：一般大小的功能會不會因此問太多題；dev-verifier 的反向檢查會不會把「條件外發現」誤判成未過。
